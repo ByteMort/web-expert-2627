@@ -211,7 +211,7 @@ describe('/api/task-user', () => {
         expect(res.body.errors).toEqual(['Database is unreachable.']);
     });
 
-        it("POST: should give error if task does not exist", async () => {
+    it("POST: should give error if task does not exist", async () => {
         const listRes = await adminAgent.get('/api/task-user');
         const bob = listRes.body.users.find((u: any) => u.username === 'Bob');
 
